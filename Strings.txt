@@ -1,0 +1,23 @@
+SCOPUS:
+
+TITLE-ABS-KEY (("unit test" OR "unit tests") AND ("artificial intelligence" OR "large language model*" OR "machine learning") AND ("automated test generation" OR "AI-generated test*" OR "test case generation" OR "test synthesis" OR "generated test case*"))
+
+IEEE Xplore:
+
+("All Metadata":"unit test" OR "All Metadata":"unit tests") AND ("All Metadata":"artificial intelligence" OR "All Metadata":"large language model*" OR "All Metadata":"machine learning") AND ("All Metadata": "automated test generation" OR "All Metadata":"AI-generated test*" OR "All Metadata":"test case generation" OR "All Metadata":"test synthesis" OR "All Metadata":"generated test case*")
+
+Web of Science:
+
+TS=(("unit test" OR "unit tests") AND ("artificial intelligence" OR "large language model*" OR "machine learning") AND ("automated test generation" OR "AI-generated test*" OR "test case generation" OR "test synthesis" OR "generated test case*"))
+
+ScienceDirect:
+
+("unit test" OR "unit tests") AND ("artificial intelligence" OR "large language models" OR "machine learning") AND ("automated test generation" OR "test case generation" OR "test synthesis")
+
+ACM Digital Libary:
+
+(Title:("unit test" OR "unit tests") OR Abstract:("unit test" OR "unit tests")) AND ("artificial intelligence" OR "large language model*" OR "machine learning") AND ("automated test generation" OR "AI-generated test*" OR "test case generation" OR "test synthesis")
+
+SpringerLink:
+
+("unit test" OR "unit tests") AND ("large language model*" OR "artificial intelligence") AND ("test case generation" OR "automated test generation")
